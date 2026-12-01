@@ -160,6 +160,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+   box-shadow: 2px 1px 4px rgba(101, 113, 122, 0.10);
 }
 
 .navLinks {
