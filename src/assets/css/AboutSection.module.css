@@ -1,0 +1,457 @@
+
+/* =====================================
+   ABOUT SECTION
+===================================== */
+
+.aboutSection {
+  width: 100%;
+  padding: 55px 5%;
+  background: var(--color-background);
+}
+
+.aboutContainer {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+/* =====================================
+   SECTION HEADING
+===================================== */
+
+.aboutHeading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.aboutEyebrow {
+  display: inline-block;
+  padding: 7px 17px;
+  border-radius: 30px;
+  background: var(--color-ice-blue);
+  color: var(--color-text);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  margin-bottom: 12px;
+}
+
+.aboutHeading h2 {
+  color: var(--color-text);
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 750;
+  line-height: 1.3;
+  margin: 0 0 10px;
+}
+
+.aboutHeading h2 span {
+  color: var(--color-primary);
+}
+
+.aboutHeading p {
+  color: var(--color-grey, var(--color-text));
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* =====================================
+   MAIN CONTENT
+===================================== */
+
+.aboutContent {
+  display: grid;
+  grid-template-columns: 1.65fr 0.9fr;
+  align-items: center;
+  gap: 40px;
+
+  padding: 35px 40px;
+  background: var(--color-ivory, #FFFEF8);
+  border: 1px solid var(--color-vanilla);
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.07);
+}
+
+/* =====================================
+   ABOUT TEXT
+===================================== */
+
+.aboutText {
+  min-width: 0;
+}
+
+.aboutTitle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.aboutTitleIcon {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  background: var(--color-vanilla);
+  color: var(--color-text);
+  font-size: 25px;
+}
+
+.aboutTitle h3 {
+  color: var(--color-text);
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.aboutDescription {
+  color: var(--color-text);
+  font-size: 14px;
+  line-height: 1.85;
+  text-align: justify;
+  margin: 0 0 16px;
+}
+
+.objectivesHeading {
+  color: var(--color-text);
+  font-size: 16px;
+  font-weight: 750;
+  margin: 23px 0 14px;
+}
+
+.objectivesList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.objectivesList li {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  color: var(--color-text);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.objectiveCheck {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: white;
+  font-size: 13px;
+  font-weight: 800;
+  margin-top: 1px;
+}
+
+/* =====================================
+   ABOUT LINK
+===================================== */
+
+.aboutReadMore {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  padding: 10px 18px;
+
+  background: var(--color-primary);
+  color: var(--color-text);
+  border-radius: 6px;
+
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.aboutReadMore:hover {
+  background: var(--color-secondary);
+  transform: translateY(-2px);
+}
+
+.aboutReadMore span {
+  font-size: 19px;
+}
+
+/* =====================================
+   LEADERSHIP AREA
+===================================== */
+
+.leadershipArea {
+  width: 100%;
+  max-width: 355px;
+  justify-self: end;
+}
+
+.leadershipHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.leadershipLabel {
+  color: var(--color-text);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.leadershipHeader h3 {
+  color: var(--color-text);
+  font-size: 20px;
+  font-weight: 750;
+  margin: 5px 0 0;
+}
+
+.slideCounter {
+  padding: 6px 10px;
+  border-radius: 5px;
+  background: var(--color-vanilla);
+  color: var(--color-text);
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* =====================================
+   LEADERSHIP CARD
+===================================== */
+
+.leadershipCard {
+  padding: 9px;
+  background: var(--color-ice-blue);
+  border: 1px solid var(--color-primary);
+  border-radius: 12px;
+}
+
+.leaderImageWrapper {
+  position: relative;
+  width: 100%;
+  height: 340px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--color-ice-blue);
+}
+
+.leaderImage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.leaderImageFallback {
+  display: none;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--color-text);
+  background: var(--color-ice-blue);
+}
+
+.leaderImageFallback span {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.leaderImageFallback small {
+  font-size: 12px;
+}
+
+/* =====================================
+   CAROUSEL ARROWS
+===================================== */
+
+.carouselArrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: var(--color-text);
+
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.carouselArrow:hover {
+  background: var(--color-secondary);
+  transform: translateY(-50%) scale(1.08);
+}
+
+.carouselPrev {
+  left: 12px;
+}
+
+.carouselNext {
+  right: 12px;
+}
+
+/* =====================================
+   LEADER INFORMATION
+===================================== */
+
+.leaderInfo {
+  padding: 16px 12px 13px;
+  background: var(--color-background);
+  text-align: center;
+  border-radius: 0 0 7px 7px;
+}
+
+.leaderRoleLabel {
+  color: var(--color-text);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.leaderInfo h4 {
+  color: var(--color-text);
+  font-size: 18px;
+  font-weight: 750;
+  margin: 7px 0 6px;
+}
+
+.leaderInfo p {
+  max-width: 280px;
+  margin: 0 auto;
+  color: var(--color-grey, var(--color-text));
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+/* =====================================
+   CAROUSEL INDICATORS
+===================================== */
+
+.carouselIndicators {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  margin-top: 16px;
+}
+
+.carouselDot {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: none;
+  border-radius: 20px;
+  background: var(--color-primary);
+  opacity: 0.45;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.carouselDot.active {
+  width: 27px;
+  opacity: 1;
+  background: var(--color-primary);
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+  .aboutContent {
+    grid-template-columns: 1.3fr 0.9fr;
+    gap: 25px;
+    padding: 28px;
+  }
+
+  .leaderImageWrapper {
+    height: 290px;
+  }
+
+  .aboutDescription {
+    font-size: 13px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 700px) {
+  .aboutSection {
+    padding: 40px 5%;
+  }
+
+  .aboutContent {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 23px 19px;
+  }
+
+  .leadershipArea {
+    max-width: 400px;
+    justify-self: center;
+  }
+
+  .leaderImageWrapper {
+    height: 350px;
+  }
+}
+
+@media (max-width: 480px) {
+  .aboutHeading h2 {
+    font-size: 23px;
+  }
+
+  .aboutHeading p {
+    font-size: 13px;
+  }
+
+  .aboutContent {
+    padding: 19px 15px;
+  }
+
+  .aboutTitle h3 {
+    font-size: 20px;
+  }
+
+  .aboutDescription {
+    font-size: 13px;
+    text-align: left;
+  }
+
+  .objectivesList li {
+    font-size: 13px;
+  }
+
+  .leaderImageWrapper {
+    height: 310px;
+  }
+
+  .leadershipHeader h3 {
+    font-size: 18px;
+  }
+}

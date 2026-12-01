@@ -1,0 +1,393 @@
+
+.widgetContainer {
+  position: fixed;
+  right: 28px;
+  bottom: 28px;
+  z-index: 9999;
+  font-family: inherit;
+}
+
+/* Floating Button */
+
+.floatingButton {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  border: none;
+  border-radius: 50%;
+  background: #79B8DC;
+  color: #FFFEF8;
+  font-size: 23px;
+  cursor: pointer;
+  box-shadow: 0 5px 18px rgba(80, 130, 160, 0.25);
+  transition: all 0.3s ease;
+}
+
+.floatingButton:hover {
+  background: #E8C96B;
+  color: #65717A;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(80, 130, 160, 0.3);
+}
+
+/* Tooltip */
+
+.tooltip {
+  position: absolute;
+  right: 72px;
+  top: 50%;
+  transform: translate(8px, -50%);
+  background: #FFFEF8;
+  color: #65717A;
+  padding: 10px 15px;
+  border-radius: 7px;
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.12);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.25s ease;
+}
+
+.floatingButton:hover .tooltip,
+.floatingButton:focus-visible .tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(0, -50%);
+}
+
+/* Enquiry Panel */
+
+.enquiryPanel {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: 540px;
+  max-height: calc(100dvh - 40px);
+
+  display: flex;
+  flex-direction: column;
+
+  background: #FFFEF8;
+  border: 1px solid #D5ECF8;
+  border-radius: 15px;
+  overflow: hidden;
+
+  box-shadow: 0 12px 40px rgba(45, 75, 95, 0.2);
+
+  animation: panelAppear 0.3s ease;
+}
+
+
+@keyframes panelAppear {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -45%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* Header */
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 17px 20px;
+  background: #F4E5AC;
+  border-bottom: 1px solid #E8C96B;
+  flex-shrink: 0;
+}
+
+.headerInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.headerIcon {
+  width: 42px;
+  height: 42px;
+  background: #D5ECF8;
+  color: #397FA7;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.headerInfo h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #65717A;
+}
+
+.headerInfo p {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #65717A;
+}
+
+.closeButton {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: #65717A;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.closeButton:hover {
+  background: #E8C96B;
+}
+
+/* Form */
+
+.enquiryForm {
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.formIntro {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #65717A;
+  margin: 0 0 18px;
+}
+
+.sectionHeading {
+  color: #65717A;
+  font-size: 13px;
+  font-weight: 700;
+  padding-bottom: 8px;
+  margin: 17px 0 13px;
+  border-bottom: 1px solid #D5ECF8;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 14px;
+  min-width: 0;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.formGroup label {
+  color: #65717A;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.formGroup label span:not(.optional) {
+  color: #B77D35;
+}
+
+.optional {
+  font-weight: 400;
+  color: #65717A;
+}
+
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  border: 1px solid #D5ECF8;
+  border-radius: 7px;
+  background: #FFFEF8;
+  color: #65717A;
+  font-family: inherit;
+  font-size: 12px;
+  outline: none;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.formGroup input:focus,
+.formGroup select:focus,
+.formGroup textarea:focus {
+  border-color: #79B8DC;
+  box-shadow: 0 0 0 3px rgba(121, 184, 220, 0.16);
+}
+
+.formGroup input::placeholder,
+.formGroup textarea::placeholder {
+  color: #9AA5AA;
+}
+
+.formGroup textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+
+/* Consent */
+
+.consentSection {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 18px 0;
+}
+
+.consentLabel {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 11px;
+  line-height: 1.6;
+  color: #65717A;
+  cursor: pointer;
+}
+
+.consentLabel input {
+  margin-top: 2px;
+  accent-color: #79B8DC;
+  cursor: pointer;
+}
+
+.consentLabel a {
+  color: #397FA7;
+  text-decoration: underline;
+}
+
+/* Submit Button */
+
+.submitButton {
+  width: 100%;
+  padding: 13px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #E8C96B;
+  color: #65717A;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.submitButton:hover {
+  background: #79B8DC;
+  color: #FFFEF8;
+  transform: translateY(-2px);
+}
+
+.formDisclaimer {
+  text-align: center;
+  font-size: 10px;
+  line-height: 1.5;
+  color: #65717A;
+  margin: 12px 0 0;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(50, 65, 75, 0.35);
+  backdrop-filter: blur(6px);
+  z-index: -1;
+}
+
+/* Success Message */
+
+.successMessage {
+  padding: 45px 25px;
+  text-align: center;
+  overflow-y: auto;
+}
+
+.successIcon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #D5ECF8;
+  color: #397FA7;
+  border-radius: 50%;
+  font-size: 30px;
+}
+
+.successMessage h3 {
+  color: #65717A;
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+
+.successMessage p {
+  color: #65717A;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.hindiMessage {
+  background: #F4E5AC;
+  padding: 10px;
+  border-radius: 7px;
+  margin: 18px 0;
+}
+
+/* Responsive */
+
+@media (max-width: 480px) {
+  .widgetContainer {
+    right: 15px;
+    bottom: 15px;
+  }
+
+  .enquiryPanel {
+    position: fixed;
+    right: 10px;
+    bottom: 10px;
+    width: calc(100vw - 20px);
+    max-height: calc(100dvh - 20px);
+    border-radius: 12px;
+  }
+
+  .formRow {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .enquiryForm {
+    padding: 16px;
+  }
+
+  .panelHeader {
+    padding: 14px 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .enquiryPanel {
+    animation: none;
+  }
+
+  .floatingButton,
+  .submitButton {
+    transition: none;
+  }
+}

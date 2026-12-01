@@ -1,0 +1,71 @@
+/* color */
+
+:root {
+  /* Brand Colors */
+  --color-primary: #79b8dc;
+  --color-secondary: #e8c96b;
+
+  /* Accent Colors */
+  --color-vanilla: #f4e5ac;
+
+  /* Background Colors */
+  --color-ice-blue: #d5ecf8;
+  --color-background: #fffef8;
+
+  /* Typography */
+  --color-text: #173b50;
+
+  /* Font Families */
+  --font-primary: "Inter", sans-serif;
+  --font-hindi: "Noto Sans Devanagari", sans-serif;
+
+  /* Font Sizes */
+  --font-xs: 12px;
+  --font-sm: 14px;
+  --font-base: 16px;
+  --font-md: 18px;
+  --font-lg: 20px;
+  --font-xl: 28px;
+  --font-2xl: 36px;
+  --font-hero: 44px;
+
+  /* Font Weights */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Line Heights */
+  --line-body: 1.5;
+  --line-heading: 1.2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-primary);
+  font-size: var(--font-base);
+  font-weight: var(--weight-regular);
+  line-height: var(--line-body);
+  background: var(--color-ivory);
+}
+
+.root {
+  overflow: visible;
+}
+
+.hindi-text {
+  font-family: var(--font-hindi);
+}

@@ -1,0 +1,314 @@
+.header {
+  width: 100%;
+  display: contents;
+  font-family: Arial, sans-serif;
+}
+
+/* Layer 1 */
+.topLayer {
+  position: sticky;
+  top: 0;
+  z-index: 1002;
+
+  height: 40px;
+}
+
+.middleLayer {
+  position: relative;
+}
+
+/* Layer 3 */
+.bottomLayer {
+  position: sticky;
+  top: 40px;
+  z-index: 1001;
+}
+
+.topBar {
+  background:  linear-gradient(90deg, #fab60b 0%, #E8C96B 100%);
+  padding: 2.5px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.skipControls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.skipControls a {
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: underline;
+  color: inherit;
+}
+
+.skipControls button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.dateTime {
+  font-size: 14px;
+  white-space: nowrap;
+  text-align: center;
+  font-weight: 500;
+}
+
+.govIdentity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-text);
+}
+
+.logo {
+  width: 36px;
+  height: 36px;
+  color: #173d32;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 23px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.govIdentity h2 {
+  font-size: 14px;
+  margin: 0 0 3px;
+}
+
+.accessibility {
+  display: flex;
+  gap: 8px;
+}
+
+.accessibility button {
+  background: transparent;
+  color: var(--color-white);
+  border: 1px solid var(--color-text);
+  padding: 5px 9px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+/* Layer 2 */
+
+.departmentIdentity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.departmentBar {
+  background: linear-gradient(90deg, #fab60b 0%, #E8C96B 100%);
+  color: var(--color-white);
+  padding: 7.5px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.departmentText {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: var(--color-text);
+}
+
+.departmentText p {
+  font-size: 16px;
+  margin: 0 0 3px;
+}
+
+.departmentText h3 {
+  font-size: 24px;
+  margin: 0;
+}
+
+.language {
+  background: transparent;
+  border: 1px solid var(--color-text);
+  color: var(--color-white);
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.departmentTagline p {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0;
+}
+
+/* Layer 3 */
+.navBar {
+  background: var(--color-vanilla);
+  padding: 8px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navLinks {
+  display: flex;
+  gap: 28px;
+  justify-content: center;
+  align-items: center;
+}
+
+.navLinks a {
+  text-decoration: none;
+  color: var(--color-text);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.navLinks a:hover {
+  color: var(--color-primary);
+}
+
+.menuButton {
+  display: none;
+  border: none;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* dep logo */
+.departmentLogo {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  background: var(--color-white);
+  padding: 4px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+/* Ashoka Stambh */
+.nationalEmblem img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+/* Theme Button */
+.themeButton {
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--color-primary);
+  border-radius: 50%;
+  background-color: transparent;
+  color: var(--color-text);
+  font-size: 17px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Right Side */
+.departmentRight {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.themeButton:hover {
+  background-color: var(--color-primary);
+  transform: rotate(15deg);
+}
+
+.homeLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+}
+
+.homeLink svg {
+  font-size: 15px;
+  transition: transform 0.2s ease;
+  padding-bottom: 2px;
+}
+
+/* Booking Open Button */
+.bookingBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 15px;
+  background-color: #79b8dc;
+  color: #173b50 !important;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: all 0.25s ease;
+}
+
+.bookingBtn:hover {
+  background-color: #5da5d0;
+  transform: translateY(-2px);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* Old Site Button */
+.oldSiteBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 15px;
+  background-color: #e8c96b;
+  color: #493a16 !important;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: all 0.25s ease;
+}
+
+.oldSiteBtn:hover {
+  background-color: #d8b653;
+  transform: translateY(-2px);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .topBar {
+    padding: 10px 4%;
+  }
+
+  .govIdentity h2 {
+    font-size: 14px;
+  }
+
+  .departmentBar h3 {
+    font-size: 12px;
+  }
+
+  .accessibility {
+    gap: 3px;
+  }
+
+  .navLinks {
+    gap: 12px;
+  }
+
+  .navLinks a {
+    font-size: 12px;
+  }
+}

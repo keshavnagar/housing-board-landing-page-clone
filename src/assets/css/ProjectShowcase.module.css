@@ -1,0 +1,143 @@
+
+.projectShowcase {
+  width: 100%;
+  padding: 60px 5%;
+  background: var(--color-vanilla, #F4E5AC);
+}
+
+.showcaseContainer {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* =====================================
+   RESULTS HEADER
+===================================== */
+
+.resultsHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.resultsHeader h3 {
+  color: #263746;
+  font-size: 19px;
+  font-weight: 750;
+  margin: 0 0 5px;
+}
+
+.resultsHeader p {
+  color: var(--color-grey, #65717A);
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.resultsCount {
+  flex-shrink: 0;
+  padding: 7px 13px;
+  border-radius: 20px;
+
+  background: var(--color-ice-blue, #D5ECF8);
+  color: #397FA8;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* =====================================
+   PROJECT GRID
+===================================== */
+
+.projectsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+/* =====================================
+   EMPTY STATE
+===================================== */
+
+.noResults {
+  padding: 55px 20px;
+  text-align: center;
+
+  background: var(--color-ivory, #FFFEF8);
+  border: 1px dashed var(--color-primary, #79B8DC);
+  border-radius: 12px;
+}
+
+.noResults h3 {
+  color: #263746;
+  font-size: 20px;
+  margin: 0 0 10px;
+}
+
+.noResults p {
+  color: var(--color-grey, #65717A);
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0 auto 20px;
+  max-width: 450px;
+}
+
+.noResultsButton {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+
+  background: #397FA8;
+  color: #FFFFFF;
+
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.noResultsButton:hover {
+  background: #28678F;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+  .projectsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px;
+  }
+
+  .projectShowcase {
+    padding: 45px 4%;
+  }
+}
+
+@media (max-width: 600px) {
+  .projectShowcase {
+    padding: 40px 5%;
+  }
+
+  .projectsGrid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .resultsHeader {
+    align-items: flex-start;
+  }
+
+  .resultsHeader h3 {
+    font-size: 17px;
+  }
+
+  .resultsHeader p {
+    max-width: 250px;
+  }
+}
