@@ -1,5 +1,3 @@
-
-import React from "react";
 import styles from "../assets/css/NotificationBar.module.css";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faBullhorn } from "@fortawesome/free-solid-svg-icons";

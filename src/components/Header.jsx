@@ -5,9 +5,11 @@ import { faHouse } from "@fortawesome/free-solid-svg-icons";
 import { useState } from "react";
 import { faCalendarCheck, faChevronDown } from "@fortawesome/free-solid-svg-icons";
 import { faArrowUpRightFromSquare } from "@fortawesome/free-solid-svg-icons";
+import { navItems } from "../data/navData";
 
 function Header() {
     const [darkMode, setDarkMode] = useState(false);
+    const [openMenu, setOpenMenu] = useState(null);
 
     return (
         <header className={styles.header}>
@@ -92,30 +94,37 @@ function Header() {
                             <FontAwesomeIcon icon={faHouse} />
                             <span>Home</span>
                         </a>
-                        <a href="/about"><span>About</span>   <FontAwesomeIcon
-                            icon={faChevronDown}
-                            className={styles.dropdownArrow}
-                        /></a>
-                        <a href="/alloteeCorner"> <span>Allotee Corner</span> <FontAwesomeIcon
-                            icon={faChevronDown}
-                            className={styles.dropdownArrow}
-                        /> </a>
-                        <a href="/EmployeeCorner"> <span>Employee Corner</span> <FontAwesomeIcon
-                            icon={faChevronDown}
-                            className={styles.dropdownArrow}
-                        /></a>
-                        <a href="/citizenCorner"> <span>Citizen Corner</span> <FontAwesomeIcon
-                            icon={faChevronDown}
-                            className={styles.dropdownArrow}
-                        /></a>
-                        <a href="/regEtender"> <span>Reg/E-Tender</span> <FontAwesomeIcon
-                            icon={faChevronDown}
-                            className={styles.dropdownArrow}
-                        /></a>
-                        <a href="/architect"> <span>Architect</span><FontAwesomeIcon
-                            icon={faChevronDown}
-                            className={styles.dropdownArrow}
-                        /></a>
+                        {navItems.map((item) => (
+                            <div
+                                className={`${styles.navItem} ${openMenu === item.label ? styles.navItemOpen : ""}`}
+                                key={item.label}
+                            >
+                                <div className={styles.navItemHeading}>
+                                    <a href={item.href}>{item.label}</a>
+                                    <button
+                                        type="button"
+                                        className={styles.dropdownToggle}
+                                        aria-label={`Toggle ${item.label} submenu`}
+                                        aria-haspopup="true"
+                                        aria-expanded={openMenu === item.label}
+                                        onClick={() => setOpenMenu(openMenu === item.label ? null : item.label)}
+                                    >
+                                        <FontAwesomeIcon icon={faChevronDown} />
+                                    </button>
+                                </div>
+                                {item.children && (
+                                    <ul className={styles.submenu} aria-label={`${item.label} submenu`}>
+                                        {item.children.map((child) => (
+                                            <li key={child.label}>
+                                                <a href={child.href} onClick={() => setOpenMenu(null)}>
+                                                    {child.label}
+                                                </a>
+                                            </li>
+                                        ))}
+                                    </ul>
+                                )}
+                            </div>
+                        ))}
                         <a href="/bookingOpen" className={styles.bookingBtn}>
                             <FontAwesomeIcon icon={faCalendarCheck} />
                             <span>Booking Open</span>

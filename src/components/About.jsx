@@ -1,5 +1,5 @@
 
-import React, { useState } from "react";
+import { useState } from "react";
 import styles from "../assets/css/AboutSection.module.css";
 
 const leadershipSlides = [
