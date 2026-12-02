@@ -225,7 +225,7 @@
 .submenu {
   position: absolute;
   top: 100%;
-  left: 50%;
+  left: 0;
   z-index: 1003;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -243,7 +243,7 @@
   box-shadow: 0 12px 28px rgba(20, 35, 45, 0.18);
   opacity: 0;
   visibility: hidden;
-  transform: translate(-50%, 8px);
+  transform: translateY(8px);
   transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s;
 }
 
@@ -256,7 +256,7 @@
 .navItemOpen .submenu {
   opacity: 1;
   visibility: visible;
-  transform: translate(-50%, 0);
+  transform: translateY(0);
 }
 
 .navItem:first-of-type .submenu {
@@ -461,15 +461,4 @@
     transform: translateY(0);
   }
 
-  .navItem:nth-last-of-type(1) .submenu {
-    left: auto;
-    right: 0;
-    transform: translateY(8px);
-  }
-
-  .navItem:nth-last-of-type(1):hover .submenu,
-  .navItem:nth-last-of-type(1):focus-within .submenu,
-  .navItem:nth-last-of-type(1).navItemOpen .submenu {
-    transform: translateY(0);
-  }
 }
