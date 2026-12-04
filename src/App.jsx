@@ -8,16 +8,20 @@ import GovernmentPartners from "./components/GovernmentPartners";
 import Footer from "./components/Footer";
 import EnquiryWidget from "./components/EnquiryWidget";
 import VisionMission from "./components/VisionMission";
+import Leadership from "./components/Leadership";
 
 function App() {
-  const isVisionMissionPage =
-    window.location.pathname === "/about/vision-mission";
+  const currentPath = window.location.pathname;
+  const isVisionMissionPage = currentPath === "/about/vision-mission";
+  const isLeadershipPage = currentPath === "/leadership";
 
   return (
     <>
       <Header />
       <main>
-        {isVisionMissionPage ? (
+        {isLeadershipPage ? (
+          <Leadership />
+        ) : isVisionMissionPage ? (
           <VisionMission />
         ) : (
           <>

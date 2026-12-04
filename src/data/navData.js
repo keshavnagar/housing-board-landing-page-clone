@@ -6,7 +6,7 @@ export const navItems = [
         children: [
             { label: "Vision / Mission", href: "/about/vision-mission" },
             { label: "Profile", href: "/about/profile" },
-            { label: "Our Leadership", href: "/about/leadership" },
+            { label: "Our Leadership", href: "/leadership" },
             { label: "Activities", href: "/about/activities" },
             { label: "Achievements", href: "/about/achievements" },
             { label: "Management", href: "/about/management" },
