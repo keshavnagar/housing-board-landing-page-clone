@@ -11,6 +11,7 @@ import VisionMission from "./components/VisionMission";
 import Leadership from "./components/Leadership";
 import Profile from "./components/Profile";
 import Activities from "./components/Activities";
+import Management from "./components/Management";
 
 function App() {
   const currentPath = window.location.pathname;
@@ -18,6 +19,7 @@ function App() {
   const isProfilePage = currentPath === "/about/profile";
   const isVisionMissionPage = currentPath === "/about/vision-mission";
   const isLeadershipPage = currentPath === "/leadership";
+  const isManagementPage = currentPath === "/about/management";
 
   return (
     <>
@@ -31,6 +33,8 @@ function App() {
           <Leadership />
         ) : isVisionMissionPage ? (
           <VisionMission />
+        ) : isManagementPage ? (
+          <Management />
         ) : (
           <>
             <HeroCarousel />
