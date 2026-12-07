@@ -9,9 +9,13 @@ import Footer from "./components/Footer";
 import EnquiryWidget from "./components/EnquiryWidget";
 import VisionMission from "./components/VisionMission";
 import Leadership from "./components/Leadership";
+import Profile from "./components/Profile";
+import Activities from "./components/Activities";
 
 function App() {
   const currentPath = window.location.pathname;
+  const isActivitiesPage = currentPath === "/about/activities";
+  const isProfilePage = currentPath === "/about/profile";
   const isVisionMissionPage = currentPath === "/about/vision-mission";
   const isLeadershipPage = currentPath === "/leadership";
 
@@ -19,7 +23,11 @@ function App() {
     <>
       <Header />
       <main>
-        {isLeadershipPage ? (
+        {isActivitiesPage ? (
+          <Activities />
+        ) : isProfilePage ? (
+          <Profile />
+        ) : isLeadershipPage ? (
           <Leadership />
         ) : isVisionMissionPage ? (
           <VisionMission />
