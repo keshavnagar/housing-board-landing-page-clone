@@ -12,6 +12,7 @@ import Leadership from "./components/Leadership";
 import Profile from "./components/Profile";
 import Activities from "./components/Activities";
 import Management from "./components/Management";
+import Achievements from "./components/Achievements";
 
 function App() {
   const currentPath = window.location.pathname;
@@ -20,6 +21,7 @@ function App() {
   const isVisionMissionPage = currentPath === "/about/vision-mission";
   const isLeadershipPage = currentPath === "/leadership";
   const isManagementPage = currentPath === "/about/management";
+  const isAchievementsPage = currentPath === "/about/achievements";
 
   return (
     <>
@@ -35,6 +37,8 @@ function App() {
           <VisionMission />
         ) : isManagementPage ? (
           <Management />
+        ) : isAchievementsPage ? (
+          <Achievements />
         ) : (
           <>
             <HeroCarousel />
