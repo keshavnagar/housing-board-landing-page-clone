@@ -1,0 +1,59 @@
+.mapFrame {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.mapGraphic :global(svg) {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.mapGraphic :global(#bm-labels) {
+  pointer-events: none;
+}
+
+.mapGraphic :global(path[data-district]:hover),
+.mapGraphic :global(path[data-district]:focus-visible) {
+  filter: brightness(0.9);
+  outline: none;
+}
+
+.mapMessage {
+  padding: 48px 12px;
+  color: #536874;
+  text-align: center;
+}
+
+.mapWarning {
+  margin-top: 8px;
+  padding: 9px 11px;
+  border-left: 3px solid #b05c36;
+  color: #71412c;
+  background: #fff5ed;
+  font-size: 12px;
+}
+
+.tooltip {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  max-width: 190px;
+  flex-direction: column;
+  gap: 2px;
+  padding: 7px 10px;
+  border: 1px solid;
+  border-radius: 3px;
+  color: var(--color-text);
+  background: #fffef8;
+  box-shadow: 0 3px 10px rgba(23, 59, 80, 0.13);
+  font-size: 12px;
+  line-height: 1.4;
+  pointer-events: none;
+}
+
+.tooltip span {
+  font-family: var(--font-hindi);
+}

@@ -13,6 +13,7 @@ import Profile from "./components/Profile";
 import Activities from "./components/Activities";
 import Management from "./components/Management";
 import Achievements from "./components/Achievements";
+import RegionalOffice from "./components/RegionalOffice";
 
 function App() {
   const currentPath = window.location.pathname;
@@ -22,6 +23,7 @@ function App() {
   const isLeadershipPage = currentPath === "/leadership";
   const isManagementPage = currentPath === "/about/management";
   const isAchievementsPage = currentPath === "/about/achievements";
+  const isRegionalOfficePage = currentPath === "/about/office-map";
 
   return (
     <>
@@ -39,6 +41,8 @@ function App() {
           <Management />
         ) : isAchievementsPage ? (
           <Achievements />
+        ) : isRegionalOfficePage ? (
+          <RegionalOffice />
         ) : (
           <>
             <HeroCarousel />
