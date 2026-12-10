@@ -1,7 +1,7 @@
 .header {
   width: 100%;
   display: contents;
-  font-family: Arial, sans-serif;
+  font-family: var(--font-primary);
 }
 
 /* Layer 1 */
@@ -26,7 +26,8 @@
 }
 
 .topBar {
-  background:  linear-gradient(90deg, #fab60b 0%, #E8C96B 100%);
+  background: linear-gradient(90deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  color: var(--color-white);
   padding: 2.5px 5%;
   display: flex;
   align-items: center;
@@ -42,7 +43,7 @@
 }
 
 .skipControls a {
-  font-size: 14px;
+  font-size: 1rem;
   font-weight: 500;
   text-decoration: underline;
   color: inherit;
@@ -52,11 +53,11 @@
   border: none;
   background: transparent;
   cursor: pointer;
-  font-size: 12px;
+  font-size: 0.9375rem;
 }
 
 .dateTime {
-  font-size: 14px;
+  font-size: 1rem;
   white-space: nowrap;
   text-align: center;
   font-weight: 500;
@@ -66,24 +67,24 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  color: var(--color-text);
+  color: var(--color-white);
 }
 
 .logo {
   width: 36px;
   height: 36px;
-  color: #173d32;
+  color: var(--color-text);
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 23px;
+  font-size: 1.4375rem;
   object-fit: contain;
   flex-shrink: 0;
 }
 
 .govIdentity h2 {
-  font-size: 14px;
+  font-size: 1rem;
   margin: 0 0 3px;
 }
 
@@ -95,11 +96,11 @@
 .accessibility button {
   background: transparent;
   color: var(--color-white);
-  border: 1px solid var(--color-text);
+  border: 1px solid var(--color-white);
   padding: 5px 9px;
   cursor: pointer;
   font-weight: 500;
-  font-size: 14px;
+  font-size: 1rem;
 }
 
 /* Layer 2 */
@@ -111,7 +112,7 @@
 }
 
 .departmentBar {
-  background: linear-gradient(90deg, #fab60b 0%, #E8C96B 100%);
+  background: linear-gradient(90deg, var(--color-primary) 0%, var(--color-secondary) 100%);
   color: var(--color-white);
   padding: 7.5px 5%;
   display: flex;
@@ -123,33 +124,33 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  color: var(--color-text);
+  color: var(--color-white);
 }
 
 .departmentText p {
-  font-size: 16px;
+  font-size: 1rem;
   margin: 0 0 3px;
 }
 
 .departmentText h3 {
-  font-size: 24px;
+  font-size: var(--font-subheading);
   margin: 0;
 }
 
 .language {
   background: transparent;
-  border: 1px solid var(--color-text);
+  border: 1px solid var(--color-white);
   color: var(--color-white);
   padding: 6px 12px;
   cursor: pointer;
-  font-size: 14px;
+  font-size: 1rem;
   font-weight: 500;
 }
 
 .departmentTagline p {
-  font-size: 22px;
+  font-size: var(--font-subheading);
   font-weight: 600;
-  color: var(--color-text);
+  color: var(--color-white);
   margin: 0;
 }
 
@@ -173,7 +174,7 @@
 .navLinks a {
   text-decoration: none;
   color: var(--color-text);
-  font-size: 14px;
+  font-size: 1rem;
   font-weight: 500;
 }
 
@@ -236,7 +237,7 @@
   margin: 0;
   padding: 12px;
   list-style: none;
-  border: 1px solid rgba(23, 59, 80, 0.12);
+  border: 1px solid rgba(81, 67, 49, 0.12);
   border-top: 3px solid var(--color-primary);
   border-radius: 0 0 12px 12px;
   background: var(--color-white, #fff);
@@ -276,8 +277,8 @@
   padding: 10px 12px;
   border-radius: 7px;
   color: var(--color-text);
-  font-size: 13px;
-  line-height: 1.4;
+  font-size: 1rem;
+  line-height: 1.5;
   white-space: normal;
   transition: color 0.18s ease, background-color 0.18s ease;
 }
@@ -302,7 +303,7 @@
 .submenu::-webkit-scrollbar-thumb {
   border: 2px solid transparent;
   border-radius: 8px;
-  background: rgba(23, 59, 80, 0.3);
+  background: rgba(81, 67, 49, 0.3);
   background-clip: padding-box;
 }
 
@@ -314,7 +315,7 @@
   display: none;
   border: none;
   background: transparent;
-  font-size: 22px;
+  font-size: 1.375rem;
   cursor: pointer;
 }
 
@@ -344,7 +345,7 @@
   border-radius: 50%;
   background-color: transparent;
   color: var(--color-text);
-  font-size: 17px;
+  font-size: 1.0625rem;
   cursor: pointer;
   transition: all 0.3s ease;
 }
@@ -358,6 +359,7 @@
 
 .themeButton:hover {
   background-color: var(--color-primary);
+  color: var(--color-white);
   transform: rotate(15deg);
 }
 
@@ -369,7 +371,7 @@
 }
 
 .homeLink svg {
-  font-size: 15px;
+  font-size: 1rem;
   transition: transform 0.2s ease;
   padding-bottom: 2px;
 }
@@ -381,8 +383,8 @@
   justify-content: center;
   gap: 8px;
   padding: 9px 15px;
-  background-color: #79b8dc;
-  color: #173b50 !important;
+  background-color: var(--color-primary);
+  color: var(--color-white) !important;
   border-radius: 6px;
   text-decoration: none;
   font-weight: 600;
@@ -391,7 +393,7 @@
 }
 
 .bookingBtn:hover {
-  background-color: #5da5d0;
+  background-color: var(--color-primary);
   transform: translateY(-2px);
   box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
 }
@@ -403,8 +405,8 @@
   justify-content: center;
   gap: 8px;
   padding: 9px 15px;
-  background-color: #e8c96b;
-  color: #493a16 !important;
+  background-color: var(--color-secondary);
+  color: var(--color-white) !important;
   border-radius: 6px;
   text-decoration: none;
   font-weight: 600;
@@ -413,7 +415,7 @@
 }
 
 .oldSiteBtn:hover {
-  background-color: #d8b653;
+  background-color: var(--color-secondary);
   transform: translateY(-2px);
   box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
 }
@@ -425,11 +427,11 @@
   }
 
   .govIdentity h2 {
-    font-size: 14px;
+    font-size: 1rem;
   }
 
   .departmentBar h3 {
-    font-size: 12px;
+    font-size: var(--font-subheading-mobile);
   }
 
   .accessibility {
@@ -441,7 +443,7 @@
   }
 
   .navLinks a {
-    font-size: 12px;
+    font-size: 0.9375rem;
   }
 
   .submenu {

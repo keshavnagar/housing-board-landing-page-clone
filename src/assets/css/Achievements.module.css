@@ -15,15 +15,15 @@
   gap: 10px;
   padding-bottom: 14px;
   border-bottom: 1px solid var(--color-ice-blue);
-  color: #65717a;
-  font-size: 13px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
   font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
 .breadcrumb a {
-  color: #65717a;
+  color: var(--color-text-muted);
   text-decoration: none;
 }
 
@@ -42,16 +42,16 @@
 }
 
 .pageIntroduction h1 {
-  color: #65717a;
-  font-size: clamp(30px, 4vw, 40px);
+  color: var(--color-text-muted);
+  font-size: clamp(var(--font-page-title-mobile), 2.6vw, var(--font-page-title));
   font-weight: 700;
   line-height: 1.2;
 }
 
 .pageIntroduction p {
   max-width: 590px;
-  color: #65717a;
-  font-size: 16px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
   line-height: 1.7;
 }
 
@@ -70,15 +70,15 @@
 }
 
 .sectionHeading h2 {
-  color: #65717a;
-  font-size: clamp(21px, 2.5vw, 27px);
+  color: var(--color-text-muted);
+  font-size: clamp(var(--font-section-title-mobile), 2vw, var(--font-section-title));
   line-height: 1.3;
 }
 
 .sectionHeading p {
   max-width: 600px;
-  color: #65717a;
-  font-size: 15px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
   line-height: 1.65;
 }
 
@@ -129,8 +129,8 @@
 }
 
 .cardValue {
-  color: #65717a;
-  font-size: clamp(23px, 2.4vw, 29px);
+  color: var(--color-text-muted);
+  font-size: clamp(1.4375rem, 2.4vw, 1.8125rem);
   font-weight: 700;
   font-variant-numeric: tabular-nums;
   line-height: 1.2;
@@ -138,8 +138,8 @@
 
 .cardContent h3 {
   margin-top: 8px;
-  color: #65717a;
-  font-size: 14px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
   font-weight: 500;
   line-height: 1.45;
 }
@@ -153,12 +153,12 @@
   padding: 17px 20px;
   border-left: 4px solid var(--color-secondary);
   background: var(--color-vanilla);
-  color: #65717a;
-  font-size: 16px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
 }
 
 .total strong {
-  font-size: clamp(22px, 2.5vw, 28px);
+  font-size: clamp(1.375rem, 2.5vw, 1.75rem);
   font-variant-numeric: tabular-nums;
 }
 
@@ -226,8 +226,8 @@
 
 .milestoneCard h3 {
   margin-bottom: 12px;
-  color: #65717a;
-  font-size: 19px;
+  color: var(--color-text-muted);
+  font-size: 1.1875rem;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
@@ -245,7 +245,7 @@
   gap: 12px;
   min-width: 0;
   padding: 12px 14px;
-  color: #65717a;
+  color: var(--color-text-muted);
 }
 
 .housingMetric {
@@ -257,13 +257,13 @@
 }
 
 .metrics dt {
-  font-size: 14px;
-  line-height: 1.4;
+  font-size: 1rem;
+  line-height: 1.5;
 }
 
 .metrics dd {
   flex: 0 0 auto;
-  font-size: 20px;
+  font-size: 1.25rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
@@ -300,7 +300,7 @@
 
   .pageIntroduction p,
   .sectionHeading p {
-    font-size: 14px;
+    font-size: 1rem;
   }
 
   .achievementGrid {
@@ -313,11 +313,11 @@
   }
 
   .cardValue {
-    font-size: 22px;
+    font-size: 1.375rem;
   }
 
   .cardContent h3 {
-    font-size: 13px;
+    font-size: 1rem;
   }
 
   .total {

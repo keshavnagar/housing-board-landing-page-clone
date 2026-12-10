@@ -7,8 +7,8 @@
 }
 
 .sectionHeading > p {
-  color: #65717a;
-  font-size: 11px;
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
   font-weight: 700;
   letter-spacing: 0.12em;
 }
@@ -17,8 +17,8 @@
   margin-top: 3px;
   color: var(--color-text);
   font-family: var(--font-hindi);
-  font-size: 25px;
-  line-height: 1.4;
+  font-size: var(--font-section-title);
+  line-height: 1.5;
 }
 
 .profileGrid {
@@ -40,7 +40,7 @@
   align-items: center;
   justify-content: center;
   padding: 10px;
-  background: rgba(213, 236, 248, 0.42);
+  background: rgba(234, 232, 223, 0.42);
 }
 
 .portrait img {
@@ -62,16 +62,16 @@
 
 .profileDetails h3 {
   color: var(--color-text);
-  font-size: 17px;
+  font-size: 1.0625rem;
   line-height: 1.4;
 }
 
 .profileDetails p {
   margin-top: 5px;
-  color: #536874;
+  color: var(--color-text-muted);
   font-family: var(--font-hindi);
-  font-size: 15px;
-  line-height: 1.6;
+  font-size: 1rem;
+  line-height: 1.75;
 }
 
 @media (max-width: 640px) {

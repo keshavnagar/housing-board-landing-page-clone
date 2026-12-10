@@ -8,20 +8,20 @@
 .sectionTag {
   display: inline-block;
   padding: 8px 19px;
-  background: var(--color-ivory, #FFFEF8);
-  border: 1px solid var(--color-vanilla, #F4E5AC);
+  background: var(--color-ivory, var(--color-background));
+  border: 1px solid var(--color-vanilla, var(--color-surface-alt));
   border-radius: 7px;
   box-shadow: 0 2px 7px rgba(0, 0, 0, 0.07);
 
-  color: #397FA8;
-  font-size: 14px;
-  font-weight: 750;
+  color: var(--color-primary);
+  font-size: 1rem;
+  font-weight: 700;
 }
 
 .sectionTitle {
-  color: #263746;
-  font-size: clamp(25px, 3vw, 32px);
-  font-weight: 750;
+  color: var(--color-text);
+  font-size: clamp(var(--font-section-title-mobile), 2vw, var(--font-section-title));
+  font-weight: 700;
   margin: 15px 0 9px;
 }
 
@@ -31,8 +31,8 @@
   border-radius: 5px;
   background: linear-gradient(
     90deg,
-    var(--color-primary, #79B8DC),
-    var(--color-secondary, #E8C96B)
+    var(--color-primary),
+    var(--color-secondary)
   );
   margin: 0 auto 17px;
 }
@@ -40,8 +40,8 @@
 .sectionDescription {
   max-width: 880px;
   margin: 0 auto;
-  color: var(--color-grey, #65717A);
-  font-size: 14px;
+  color: var(--color-grey, var(--color-text-muted));
+  font-size: 1rem;
   line-height: 1.8;
 }
 
@@ -51,7 +51,7 @@
   }
 
   .sectionDescription {
-    font-size: 13px;
+    font-size: 1rem;
     padding: 0 5px;
   }
 }

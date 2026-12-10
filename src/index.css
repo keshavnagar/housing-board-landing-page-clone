@@ -1,33 +1,51 @@
 /* color */
 
 :root {
-  /* Brand Colors */
-  --color-primary: #79b8dc;
-  --color-secondary: #e8c96b;
+  --color-primary: #514331;
+  --color-secondary: #77744d;
+  --color-accent: #b18b54;
+  --color-olive-text: #615e3d;
+  --color-text: #302f29;
+  --color-text-muted: #62603f;
+  --color-background: #f3f4f0;
+  --color-surface: #ffffff;
+  --color-surface-alt: #eae8df;
+  --color-border: #d9d8ce;
+  --color-control-border: #615e3d;
+  --color-on-accent: #ffffff;
 
-  /* Accent Colors */
-  --color-vanilla: #f4e5ac;
+  --color-white: #ffffff;
+  --color-dark: var(--color-text);
+  --color-grey: var(--color-text-muted);
+  --color-ivory: var(--color-background);
+  --color-ice-blue: var(--color-surface-alt);
+  --color-vanilla: var(--color-surface-alt);
 
-  /* Background Colors */
-  --color-ice-blue: #d5ecf8;
-  --color-background: #fffef8;
+  --font-primary: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+  --font-hindi: "Noto Sans Devanagari", "Nirmala UI", sans-serif;
 
-  /* Typography */
-  --color-text: #173b50;
+  --font-page-title: 2.125rem;
+  --font-page-title-mobile: 1.75rem;
+  --font-section-title: 1.625rem;
+  --font-section-title-mobile: 1.4375rem;
+  --font-subheading: 1.3125rem;
+  --font-subheading-mobile: 1.1875rem;
+  --font-card-title: 1.1875rem;
+  --font-card-title-mobile: 1.125rem;
+  --font-body: 1.125rem;
+  --font-nav: 1rem;
+  --font-supporting: 1rem;
+  --font-supporting-small: 0.9375rem;
+  --font-base-mobile: 1.0625rem;
 
-  /* Font Families */
-  --font-primary: "Inter", sans-serif;
-  --font-hindi: "Noto Sans Devanagari", sans-serif;
-
-  /* Font Sizes */
-  --font-xs: 12px;
-  --font-sm: 14px;
-  --font-base: 16px;
-  --font-md: 18px;
-  --font-lg: 20px;
-  --font-xl: 28px;
-  --font-2xl: 36px;
-  --font-hero: 44px;
+  --font-xs: 0.875rem;
+  --font-sm: var(--font-supporting-small);
+  --font-base: var(--font-body);
+  --font-md: 1.25rem;
+  --font-lg: 1.5rem;
+  --font-xl: 2rem;
+  --font-2xl: 2.5rem;
+  --font-hero: 3rem;
 
   /* Font Weights */
   --weight-regular: 400;
@@ -36,8 +54,8 @@
   --weight-bold: 700;
 
   /* Line Heights */
-  --line-body: 1.5;
-  --line-heading: 1.2;
+  --line-body: 1.6;
+  --line-heading: 1.25;
 }
 
 * {
@@ -59,7 +77,8 @@ body {
   font-size: var(--font-base);
   font-weight: var(--weight-regular);
   line-height: var(--line-body);
-  background: var(--color-ivory);
+  color: var(--color-text);
+  background: var(--color-background);
 }
 
 .root {
@@ -68,4 +87,11 @@ body {
 
 .hindi-text {
   font-family: var(--font-hindi);
+  line-height: 1.75;
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: var(--font-base-mobile);
+  }
 }

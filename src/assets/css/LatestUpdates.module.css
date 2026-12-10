@@ -6,7 +6,7 @@
 .latestSection {
   width: 100%;
   padding: 85px 5% 75px;
-  background: var(--color-ivory, #FFFEF8);
+  background: var(--color-ivory, var(--color-background));
   position: relative;
   overflow: hidden;
 }
@@ -32,9 +32,9 @@
   gap: 8px;
   padding: 7px 15px;
   border-radius: 30px;
-  background: #F8F1D9;
-  color: #806A2B;
-  font-size: 11px;
+  background: var(--color-surface-alt);
+  color: var(--color-olive-text);
+  font-size: 0.9375rem;
   font-weight: 700;
   letter-spacing: 1.2px;
   margin-bottom: 15px;
@@ -43,25 +43,25 @@
 .eyebrowDot {
   width: 7px;
   height: 7px;
-  background: #D4AD42;
+  background: var(--color-secondary);
   border-radius: 50%;
 }
 
 .sectionHeading h2 {
-  font-size: clamp(27px, 3vw, 36px);
-  font-weight: 750;
-  color: #344D63;
+  font-size: clamp(var(--font-section-title-mobile), 2vw, var(--font-section-title));
+  font-weight: 700;
+  color: var(--color-text);
   line-height: 1.2;
 }
 
 .headingHighlight {
-  color: #D4AD42;
+  color: var(--color-olive-text);
 }
 
 .sectionHeading > p {
   margin-top: 12px;
-  color: #65717A;
-  font-size: 14px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
   line-height: 1.7;
 }
 
@@ -81,14 +81,14 @@
 ========================================= */
 
 .updateCard {
-  --card-accent: #79B8DC;
-  --card-soft: #EAF4F9;
+  --card-accent: var(--color-primary);
+  --card-soft: var(--color-surface-alt);
 
   display: flex;
   flex-direction: column;
   min-width: 0;
   background: #FFFFFF;
-  border: 1px solid #E8EDF0;
+  border: 1px solid var(--color-surface-alt);
   border-radius: 13px;
   overflow: hidden;
   box-shadow: 0 5px 20px rgba(52, 77, 99, 0.07);
@@ -105,18 +105,18 @@
 /* Card accent variations */
 
 .blue {
-  --card-accent: #79B8DC;
-  --card-soft: #EAF4F9;
+  --card-accent: var(--color-primary);
+  --card-soft: var(--color-surface-alt);
 }
 
 .yellow {
-  --card-accent: #D4AD42;
-  --card-soft: #FBF5E3;
+  --card-accent: var(--color-secondary);
+  --card-soft: var(--color-surface-alt);
 }
 
 .slate {
-  --card-accent: #587E98;
-  --card-soft: #EDF2F5;
+  --card-accent: var(--color-primary);
+  --card-soft: var(--color-surface-alt);
 }
 
 /* =========================================
@@ -140,17 +140,17 @@
   place-items: center;
   border-radius: 10px;
   background: #FFFFFF;
-  color: #587E98;
-  font-size: 26px;
+  color: var(--color-primary);
+  font-size: 1.625rem;
   font-weight: 700;
 }
 
 .yellow .cardIcon {
-  color: #A2832E;
+  color: var(--color-olive-text);
 }
 
 .slate .cardIcon {
-  color: #587E98;
+  color: var(--color-primary);
 }
 
 .cardHeading {
@@ -159,26 +159,26 @@
 }
 
 .cardHeading h3 {
-  color: #344D63;
-  font-size: 17px;
-  font-weight: 750;
+  color: var(--color-text);
+  font-size: var(--font-card-title);
+  font-weight: 700;
   line-height: 1.35;
 }
 
 .cardHeading p {
   margin-top: 4px;
-  color: #65717A;
-  font-size: 11px;
-  line-height: 1.4;
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+  line-height: 1.6;
 }
 
 .itemCount {
   flex-shrink: 0;
-  color: #587E98;
-  font-size: 12px;
-  font-weight: 750;
+  color: var(--color-primary);
+  font-size: 0.9375rem;
+  font-weight: 700;
   background: #FFFFFF;
-  border: 1px solid #DCEAF1;
+  border: 1px solid var(--color-surface-alt);
   border-radius: 20px;
   padding: 5px 9px;
 }
@@ -194,7 +194,7 @@
 
 .updateItem {
   padding: 17px 0;
-  border-bottom: 1px solid #E9EEF1;
+  border-bottom: 1px solid var(--color-surface-alt);
 }
 
 .updateItem:last-child {
@@ -209,25 +209,25 @@
 }
 
 .itemType {
-  font-size: 9px;
-  font-weight: 750;
+  font-size: 0.9375rem;
+  font-weight: 700;
   letter-spacing: 1px;
-  color: #7891A2;
+  color: var(--color-text-muted);
 }
 
 .pdfBadge {
-  font-size: 9px;
-  font-weight: 750;
-  color: #9D7B27;
-  background: #FBF5E3;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--color-olive-text);
+  background: var(--color-surface-alt);
   border-radius: 4px;
   padding: 4px 7px;
 }
 
 .updateItem h4 {
-  color: #344D63;
-  font-size: 14px;
-  font-weight: 650;
+  color: var(--color-text);
+  font-size: 1rem;
+  font-weight: 600;
   line-height: 1.55;
   overflow-wrap: anywhere;
 }
@@ -237,13 +237,13 @@
   flex-wrap: wrap;
   gap: 5px 14px;
   margin-top: 8px;
-  color: #65717A;
-  font-size: 11px;
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
 }
 
 .dateLabel {
-  font-weight: 650;
-  color: #344D63;
+  font-weight: 600;
+  color: var(--color-text);
 }
 
 .itemAction {
@@ -251,9 +251,9 @@
   align-items: center;
   gap: 6px;
   margin-top: 10px;
-  color: #477F9F;
-  font-size: 11px;
-  font-weight: 650;
+  color: var(--color-primary);
+  font-size: 0.9375rem;
+  font-weight: 600;
 }
 
 /* =========================================
@@ -264,8 +264,8 @@
   display: flex;
   justify-content: center;
   padding: 15px 20px;
-  background: #FFFCF1;
-  border-top: 1px solid #F0EBD9;
+  background: var(--color-background);
+  border-top: 1px solid var(--color-surface-alt);
 }
 
 .viewMoreButton {
@@ -276,11 +276,11 @@
   padding: 10px 23px;
   border: 1px solid #D8C88D;
   border-radius: 6px;
-  background: #E8C96B;
-  color: #344D63;
+  background: var(--color-secondary);
+  color: var(--color-white);
   font-family: inherit;
-  font-size: 12px;
-  font-weight: 750;
+  font-size: 0.9375rem;
+  font-weight: 700;
   cursor: not-allowed;
   opacity: 0.75;
 }
@@ -324,14 +324,14 @@
 }
 
 .cardContent::-webkit-scrollbar-thumb {
-  background: #C5DFEC;
+  background: var(--color-surface-alt);
   border-radius: 20px;
   border: 1px solid #FFFFFF;
   transition: background 0.2s ease;
 }
 
 .cardContent::-webkit-scrollbar-thumb:hover {
-  background: #79B8DC;
+  background: var(--color-primary);
 }
 
 
@@ -345,8 +345,8 @@
   align-items: center;
   gap: 10px;
   margin-top: 28px;
-  color: #65717A;
-  font-size: 11px;
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
   text-align: center;
 }
 
@@ -357,10 +357,10 @@
   height: 17px;
   flex-shrink: 0;
   border-radius: 50%;
-  background: #DCEAF1;
-  color: #477F9F;
-  font-size: 11px;
-  font-weight: 750;
+  background: var(--color-surface-alt);
+  color: var(--color-primary);
+  font-size: 0.9375rem;
+  font-weight: 700;
 }
 
 /* =========================================
@@ -387,7 +387,7 @@
   }
 
   .sectionHeading > p {
-    font-size: 13px;
+    font-size: 1rem;
   }
 
   .cardsGrid {
@@ -408,7 +408,7 @@
   }
 
   .cardHeading h3 {
-    font-size: 16px;
+    font-size: var(--font-card-title-mobile);
   }
 
   .sectionNote {

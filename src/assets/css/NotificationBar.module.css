@@ -4,9 +4,9 @@
     height: 54px;
     display: flex;
     align-items: center;
-    background: var(--color-ivory, #FFFEF8);
-    border-top: 1px solid var(--color-secondary, #E8C96B);
-    border-bottom: 1px solid var(--color-ice-blue, #D5ECF8);
+    background: var(--color-ivory, var(--color-background));
+    border-top: 1px solid var(--color-secondary);
+    border-bottom: 1px solid var(--color-ice-blue, var(--color-surface-alt));
     overflow: hidden;
 }
 
@@ -22,10 +22,10 @@
     justify-content: center;
     gap: 10px;
 
-    background: var(--color-secondary, #E8C96B);
-    color: var(--color-dark, #173B50);
+    background: var(--color-secondary);
+    color: var(--color-white);
 
-    font-size: 15px;
+    font-size: 1rem;
     font-weight: 700;
     letter-spacing: 0.3px;
 
@@ -35,7 +35,7 @@
 }
 
 .notificationLabel svg {
-    font-size: 15px;
+    font-size: 1rem;
 }
 
 /* Ticker Area */
@@ -69,20 +69,20 @@
     gap: 10px;
     padding: 0 20px;
 
-    color: var(--color-dark, #173B50);
-    font-size: 14px;
+    color: var(--color-dark, var(--color-text));
+    font-size: 1rem;
     font-weight: 500;
     text-decoration: none;
 }
 
 .notificationItem:hover {
-    color: #397FA7;
+    color: var(--color-primary);
 }
 
 .newBadge {
-    background: var(--color-secondary, #E8C96B);
-    color: var(--color-dark, #173B50);
-    font-size: 10px;
+    background: var(--color-secondary);
+    color: var(--color-white);
+    font-size: 0.9375rem;
     font-weight: 700;
     padding: 3px 7px;
     border-radius: 3px;
@@ -93,12 +93,12 @@
 }
 
 .notificationDate {
-    color: #65717A;
-    font-size: 12px;
+    color: var(--color-text-muted);
+    font-size: 0.9375rem;
 }
 
 .separator {
-    color: var(--color-secondary, #E8C96B);
+    color: var(--color-olive-text);
     font-weight: 700;
     margin-left: 8px;
 }
@@ -125,12 +125,12 @@
     .notificationLabel {
         min-width: 175px;
         padding: 0 10px;
-        font-size: 11px;
+        font-size: 0.9375rem;
         gap: 7px;
     }
 
     .notificationItem {
-        font-size: 12px;
+        font-size: 0.9375rem;
         padding: 0 12px;
     }
 }
@@ -138,6 +138,6 @@
 @media (max-width: 480px) {
     .notificationLabel {
         min-width: 145px;
-        font-size: 10px;
+        font-size: 0.9375rem;
     }
 }

@@ -23,7 +23,7 @@
 
 .mapMessage {
   padding: 48px 12px;
-  color: #536874;
+  color: var(--color-text-muted);
   text-align: center;
 }
 
@@ -32,8 +32,8 @@
   padding: 9px 11px;
   border-left: 3px solid #b05c36;
   color: #71412c;
-  background: #fff5ed;
-  font-size: 12px;
+  background: var(--color-surface-alt);
+  font-size: 0.9375rem;
 }
 
 .tooltip {
@@ -47,9 +47,9 @@
   border: 1px solid;
   border-radius: 3px;
   color: var(--color-text);
-  background: #fffef8;
+  background: var(--color-background);
   box-shadow: 0 3px 10px rgba(23, 59, 80, 0.13);
-  font-size: 12px;
+  font-size: 0.9375rem;
   line-height: 1.4;
   pointer-events: none;
 }

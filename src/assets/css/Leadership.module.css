@@ -15,8 +15,8 @@
   gap: 10px;
   padding-bottom: 14px;
   border-bottom: 1px solid var(--color-ice-blue);
-  color: #65717a;
-  font-size: 13px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
   font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -43,22 +43,22 @@
 
 .hindiTitle {
   margin-bottom: 2px;
-  color: #65717a;
+  color: var(--color-text-muted);
   font-family: var(--font-hindi);
-  font-size: 16px;
+  font-size: 1rem;
 }
 
 .pageTitle {
   color: var(--color-text);
-  font-size: clamp(30px, 4vw, 40px);
+  font-size: clamp(var(--font-page-title-mobile), 2.6vw, var(--font-page-title));
   font-weight: 700;
   line-height: 1.2;
 }
 
 .introductionText {
   max-width: 590px;
-  color: #65717a;
-  font-size: 16px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
   line-height: 1.7;
 }
 
@@ -94,8 +94,8 @@
 
 .sectionEyebrow {
   margin-bottom: 8px;
-  color: #65717a;
-  font-size: 12px;
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -103,22 +103,22 @@
 
 .overviewContent h2 {
   color: var(--color-text);
-  font-size: clamp(22px, 2.8vw, 30px);
+  font-size: clamp(var(--font-subheading-mobile), 1.8vw, var(--font-subheading));
   line-height: 1.3;
 }
 
 .featuredDesignation {
   margin-top: 6px;
   color: var(--color-text);
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 600;
 }
 
 .overviewDescription {
   max-width: 560px;
   margin-top: 18px;
-  color: #65717a;
-  font-size: 15px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
   line-height: 1.75;
 }
 
@@ -137,14 +137,14 @@
 .sectionHeading h2,
 .closingMessage h2 {
   color: var(--color-text);
-  font-size: clamp(21px, 2.5vw, 27px);
+  font-size: clamp(var(--font-section-title-mobile), 2vw, var(--font-section-title));
   line-height: 1.3;
 }
 
 .sectionHeading > p {
   max-width: 460px;
-  color: #65717a;
-  font-size: 14px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
   line-height: 1.6;
 }
 
@@ -193,13 +193,13 @@
 }
 
 .portraitPlaceholder span {
-  font-size: 15px;
+  font-size: 1rem;
   font-weight: 600;
 }
 
 .portraitPlaceholder small {
-  color: #65717a;
-  font-size: 13px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
 }
 
 .profileInfo {
@@ -214,15 +214,15 @@
 
 .profileCard h3 {
   color: var(--color-text);
-  font-size: 17px;
+  font-size: 1.0625rem;
   font-weight: 700;
   line-height: 1.4;
 }
 
 .profileCard p {
   margin-top: 6px;
-  color: #65717a;
-  font-size: 14px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
   line-height: 1.5;
 }
 
@@ -235,14 +235,14 @@
 }
 
 .closingMessage h2 {
-  font-size: 19px;
+  font-size: 1.1875rem;
 }
 
 .closingMessage p {
   max-width: 850px;
   margin-top: 7px;
-  color: #65717a;
-  font-size: 14px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
   line-height: 1.65;
 }
 
@@ -279,7 +279,7 @@
   }
 
   .introductionText {
-    font-size: 14px;
+    font-size: 1rem;
   }
 
   .overview {
@@ -294,7 +294,7 @@
 
   .overviewDescription {
     margin-top: 12px;
-    font-size: 14px;
+    font-size: 1rem;
   }
 
   .profilesSection {
@@ -329,11 +329,11 @@
   }
 
   .profileCard h3 {
-    font-size: 15px;
+    font-size: 1rem;
   }
 
   .profileCard p {
-    font-size: 13px;
+    font-size: 1rem;
   }
 
   .closingMessage {

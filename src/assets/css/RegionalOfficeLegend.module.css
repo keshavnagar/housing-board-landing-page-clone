@@ -1,26 +1,26 @@
 .legend {
   overflow: hidden;
-  border: 1px solid #dfe8ec;
+  border: 1px solid var(--color-border);
   background: var(--color-background);
 }
 
 .heading {
   padding: 15px 16px 13px;
-  border-bottom: 1px solid #dfe8ec;
+  border-bottom: 1px solid var(--color-border);
   background: var(--color-ice-blue);
 }
 
 .heading h2 {
   color: var(--color-text);
   font-family: var(--font-hindi);
-  font-size: 21px;
-  line-height: 1.4;
+  font-size: 1.3125rem;
+  line-height: 1.5;
 }
 
 .heading p {
   margin-top: 3px;
-  color: #536874;
-  font-size: 14px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
   font-weight: 600;
 }
 
@@ -37,10 +37,10 @@
   align-items: center;
   gap: 9px;
   padding: 0 15px 0 0;
-  border-bottom: 1px solid #e8eef0;
+  border-bottom: 1px solid var(--color-surface-alt);
   color: var(--color-text);
   font-family: var(--font-hindi);
-  font-size: 16px;
+  font-size: 1rem;
   transition: background-color 160ms ease;
 }
 
@@ -49,13 +49,13 @@
 }
 
 .officeRow:hover {
-  background: rgba(213, 236, 248, 0.36);
+  background: rgba(234, 232, 223, 0.36);
 }
 
 .officeNumber {
-  color: #536874;
+  color: var(--color-text-muted);
   font-family: var(--font-primary);
-  font-size: 13px;
+  font-size: 1rem;
   font-weight: 600;
   text-align: right;
 }
@@ -73,7 +73,7 @@
   }
 
   .officeRow:nth-child(odd) {
-    border-right: 1px solid #e8eef0;
+    border-right: 1px solid var(--color-surface-alt);
   }
 
   .officeRow:last-child {

@@ -2,8 +2,7 @@
   min-height: 60vh;
   padding: 20px 5% 72px;
   color: var(--color-text);
-  background:
-    radial-gradient(ellipse at 86% 8%, rgba(232, 201, 107, 0.13), transparent 25%),
+  background: radial-gradient(ellipse at 86% 8%, rgba(119, 116, 77, 0.13), transparent 25%),
     var(--color-background);
 }
 
@@ -18,8 +17,8 @@
   gap: 10px;
   padding-bottom: 14px;
   border-bottom: 1px solid var(--color-ice-blue);
-  color: #65717a;
-  font-size: 13px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
   font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -48,20 +47,20 @@
   max-width: 620px;
   margin: 8px 0 16px;
   color: var(--color-text);
-  font-size: clamp(34px, 4vw, 48px);
+  font-size: clamp(var(--font-page-title-mobile), 2.6vw, var(--font-page-title));
   line-height: 1.12;
 }
 
 .heroCopy > p:not(.eyebrow) {
   max-width: 590px;
-  color: #536874;
-  font-size: 16px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
   line-height: 1.8;
 }
 
 .eyebrow {
-  color: #6d7e87;
-  font-size: 11px;
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
   font-weight: 700;
   letter-spacing: 0.13em;
   text-transform: uppercase;
@@ -75,23 +74,23 @@
   margin-top: 24px;
   padding: 12px 16px;
   border-left: 3px solid var(--color-secondary);
-  background: rgba(213, 236, 248, 0.48);
+  background: rgba(234, 232, 223, 0.48);
 }
 
 .acts span {
-  color: #65717a;
-  font-size: 12px;
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
   font-weight: 600;
 }
 
 .acts strong {
   color: var(--color-text);
-  font-size: 17px;
+  font-size: 1.0625rem;
 }
 
 .acts i {
   padding: 0 3px;
-  color: #a6b3b8;
+  color: var(--color-text-muted);
   font-style: normal;
 }
 
@@ -104,7 +103,7 @@
 .heroImage::before {
   position: absolute;
   inset: 10px 0 0 0;
-  border: 1px solid rgba(232, 201, 107, 0.85);
+  border: 1px solid rgba(119, 116, 77, 0.85);
   border-radius: 12px;
   content: "";
 }
@@ -114,7 +113,7 @@
   display: block;
   width: 100%;
   height: auto;
-  border: 1px solid rgba(232, 201, 107, 0.85);
+  border: 1px solid rgba(119, 116, 77, 0.85);
   border-radius: 12px;
   object-fit: contain;
   box-shadow: 0 14px 34px rgba(23, 59, 80, 0.14);
@@ -123,8 +122,8 @@
 .heroImage figcaption {
   position: relative;
   padding: 10px 4px 0;
-  color: #65717a;
-  font-size: 12px;
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
   font-weight: 600;
 }
 
@@ -134,7 +133,7 @@
   align-items: center;
   gap: 30px;
   padding: 24px 28px;
-  border: 1px solid rgba(213, 236, 248, 0.95);
+  border: 1px solid rgba(234, 232, 223, 0.95);
   border-left: 5px solid var(--color-primary);
   border-radius: 12px;
   background: #fff;
@@ -157,7 +156,7 @@
 }
 
 .historyIntro h2 {
-  font-size: 20px;
+  font-size: 1.25rem;
   line-height: 1.3;
 }
 
@@ -170,13 +169,13 @@
   border-radius: 50%;
   color: var(--color-text);
   background: var(--color-ice-blue);
-  font-size: 13px;
-  font-weight: 800;
+  font-size: 1rem;
+  font-weight: 700;
 }
 
 .historyBanner > p {
-  color: #536874;
-  font-size: 14px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
   line-height: 1.75;
 }
 
@@ -192,14 +191,14 @@
 .sectionHeading h2 {
   margin-top: 5px;
   color: var(--color-text);
-  font-size: clamp(24px, 3vw, 31px);
+  font-size: clamp(var(--font-section-title-mobile), 2vw, var(--font-section-title));
   line-height: 1.25;
 }
 
 .sectionDescription {
   margin-top: 8px;
-  color: #65717a;
-  font-size: 14px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
   line-height: 1.7;
 }
 
@@ -231,20 +230,20 @@
   place-items: center;
   border: 1px solid rgba(255, 255, 255, 0.35);
   border-radius: 50%;
-  color: var(--color-secondary);
-  font-size: 12px;
+  color: var(--color-white);
+  font-size: 0.9375rem;
   font-weight: 700;
 }
 
 .governanceChair p,
 .governanceChair span:not(.cardIcon) {
   color: rgba(255, 255, 255, 0.75);
-  font-size: 12px;
+  font-size: 0.9375rem;
 }
 
 .governanceChair h3 {
   margin: 2px 0 3px;
-  font-size: 19px;
+  font-size: 1.1875rem;
 }
 
 .governanceConnector {
@@ -263,7 +262,7 @@
 .governanceCard {
   min-height: 150px;
   padding: 18px;
-  border: 1px solid #e8eef0;
+  border: 1px solid var(--color-surface-alt);
   border-radius: 10px;
   background: var(--color-vanilla);
 }
@@ -271,21 +270,21 @@
 .memberCount {
   display: block;
   margin-bottom: 7px;
-  color: #3d7993;
-  font-size: 23px;
+  color: var(--color-primary);
+  font-size: 1.4375rem;
 }
 
 .governanceCard h3 {
   margin-bottom: 7px;
   color: var(--color-text);
-  font-size: 15px;
+  font-size: var(--font-card-title);
   line-height: 1.4;
 }
 
 .governanceCard p,
 .diagramNote {
-  color: #65717a;
-  font-size: 13px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
   line-height: 1.65;
 }
 
@@ -317,15 +316,15 @@
   min-height: 0;
   margin: 0 0 14px;
   color: var(--color-text);
-  font-size: 20px;
+  font-size: 1.25rem;
   line-height: 1.45;
 }
 
 .executiveInfo p {
   padding-top: 12px;
   border-top: 1px solid var(--color-ice-blue);
-  color: #65717a;
-  font-size: 16px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
   line-height: 1.6;
 }
 
@@ -341,23 +340,23 @@
   flex-direction: column;
   justify-content: space-between;
   padding: 20px;
-  border: 1px solid rgba(213, 236, 248, 0.95);
+  border: 1px solid rgba(234, 232, 223, 0.95);
   border-radius: 11px;
   background: #fff;
 }
 
 .statCard strong {
-  color: #387c9c;
-  font-size: clamp(30px, 3.2vw, 40px);
+  color: var(--color-primary);
+  font-size: clamp(1.875rem, 3.2vw, 2.5rem);
   line-height: 1;
 }
 
 .statCard span {
   max-width: 130px;
   color: var(--color-text);
-  font-size: 13px;
+  font-size: 1rem;
   font-weight: 600;
-  line-height: 1.4;
+  line-height: 1.5;
 }
 
 .officerPanel {
@@ -367,12 +366,12 @@
   margin-top: 15px;
   padding: 23px 25px;
   border-radius: 12px;
-  background: rgba(213, 236, 248, 0.45);
+  background: rgba(234, 232, 223, 0.45);
 }
 
 .officerPanel h3 {
   margin-top: 6px;
-  font-size: 18px;
+  font-size: 1.125rem;
 }
 
 .officerList {
@@ -385,8 +384,8 @@
 .officerList li {
   position: relative;
   padding-left: 15px;
-  color: #465e6a;
-  font-size: 13px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
   line-height: 1.5;
 }
 
@@ -442,22 +441,22 @@
   flex: 0 0 35px;
   place-items: center;
   border-radius: 50%;
-  color: #387c9c;
+  color: var(--color-primary);
   background: var(--color-ice-blue);
-  font-size: 11px;
-  font-weight: 800;
+  font-size: 0.9375rem;
+  font-weight: 700;
 }
 
 .frameworkTitle {
   flex: 1;
   color: var(--color-text);
-  font-size: 14px;
+  font-size: 1rem;
   font-weight: 700;
 }
 
 .expandIcon {
-  color: #487a91;
-  font-size: 23px;
+  color: var(--color-primary);
+  font-size: 1.4375rem;
   line-height: 1;
   transition: transform 160ms ease;
 }
@@ -468,8 +467,8 @@
 
 .frameworkItem > p {
   padding: 0 18px 17px 65px;
-  color: #65717a;
-  font-size: 13px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
   line-height: 1.65;
 }
 
@@ -511,10 +510,10 @@
   place-items: center;
   border: 4px solid var(--color-background);
   border-radius: 50%;
-  color: var(--color-text);
+  color: var(--color-white);
   background: var(--color-secondary);
-  font-size: 16px;
-  font-weight: 800;
+  font-size: 1rem;
+  font-weight: 700;
 }
 
 .timelineCard {
@@ -527,13 +526,13 @@
 
 .timelineCard h3 {
   color: var(--color-text);
-  font-size: 15px;
+  font-size: 1rem;
 }
 
 .timelineCard p {
   margin-top: 5px;
-  color: #65717a;
-  font-size: 12px;
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
 }
 
 @media (max-width: 860px) {
@@ -560,7 +559,7 @@
   }
 
   .heroCopy h1 {
-    font-size: clamp(32px, 9vw, 42px);
+    font-size: clamp(2rem, 9vw, 2.625rem);
   }
 
   .heroImage {
@@ -604,7 +603,7 @@
 
   .executiveInfo h3 {
     min-height: unset;
-    font-size: 18px;
+    font-size: 1.125rem;
   }
 
   .statsGrid {

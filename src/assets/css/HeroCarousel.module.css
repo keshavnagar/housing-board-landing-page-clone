@@ -4,7 +4,7 @@
   height: calc(100vh - 150px);
   min-height: 550px;
   overflow: hidden;
-  background: #26333d;
+  background: var(--color-primary);
 }
 
 /* Individual Slides */
@@ -40,14 +40,13 @@
 .overlay {
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(
+  background: linear-gradient(
       90deg,
-      rgba(23, 59, 80, 0.92) 0%,
-      rgba(23, 59, 80, 0.75) 42%,
-      rgba(23, 59, 80, 0.2) 100%
+      rgba(81, 67, 49, 0.92) 0%,
+      rgba(81, 67, 49, 0.75) 42%,
+      rgba(81, 67, 49, 0.2) 100%
     ),
-    linear-gradient(0deg, rgba(23, 59, 80, 0.4), transparent 50%);
+    linear-gradient(0deg, rgba(81, 67, 49, 0.4), transparent 50%);
 }
 
 /* Hero Content */
@@ -67,7 +66,7 @@
 
 .heroText {
   max-width: 760px;
-  color:var(--color-secondary);
+  color: var(--color-white);
 }
 
 .heroCategory {
@@ -75,11 +74,11 @@
   align-items: center;
   gap: 12px;
 
-  color: #e8c96b;
+  color: var(--color-surface-alt);
 
-  font-size: 13px;
+  font-size: 1rem;
   font-weight: 700;
-  letter-spacing: 3px;
+  letter-spacing: 0.04em;
 
   margin-bottom: 25px;
 }
@@ -87,12 +86,12 @@
 .categoryLine {
   width: 38px;
   height: 2px;
-  background: var(--color-secondary);;
+  background: var(--color-surface-alt);
 }
 
 .heroText h1 {
-  font-size: clamp(40px, 5.2vw, 72px);
-  font-weight: 750;
+  font-size: clamp(var(--font-page-title-mobile), 2.6vw, var(--font-page-title));
+  font-weight: 700;
   line-height: 1.12;
 
   max-width: 720px;
@@ -106,7 +105,7 @@
 .heroText p {
   max-width: 590px;
 
-  font-size: 17px;
+  font-size: 1.0625rem;
   line-height: 1.8;
   font-weight: 400;
 
@@ -139,7 +138,7 @@
   padding: 15px 25px;
   border-radius: 4px;
 
-  font-size: 14px;
+  font-size: 1rem;
   font-weight: 700;
 
   transition: all 0.3s ease;
@@ -147,22 +146,23 @@
 
 .primaryBtn {
   background: var(--color-secondary);
-  color: var(--color-text);
+  color: var(--color-white);
 }
 
 .primaryBtn:hover {
   background: var(--color-vanilla);
+  color: var(--color-text);
   transform: translateY(-3px);
 }
 
 .primaryBtn span {
-  font-size: 20px;
+  font-size: 1.25rem;
 }
 
 .secondaryBtn {
   border: 1px solid var(--color-ice-blue);
   color: var(--color-background);
-  background: rgba(121, 184, 220, 0.08);
+  background: rgba(81, 67, 49, 0.08);
 }
 
 .secondaryBtn:hover {
@@ -190,8 +190,8 @@
   align-items: center;
   gap: 12px;
 
-  color:    var(--color-secondary);
-  font-size: 15px;
+  color: var(--color-white);
+  font-size: 1rem;
   font-weight: 700;
 }
 
@@ -226,7 +226,7 @@
 
 .dot {
   width: 22px;
-  background: rgba(255, 254, 248, 0.5);
+  background: rgba(243, 244, 240, 0.5);
 }
 
 .activeDot {
@@ -248,19 +248,19 @@
   border: 1px solid var(--color-ice-blue);
   border-radius: 50%;
 
-  background: rgba(121, 184, 220, 0.08);;
-  color:  var(--color-background);;
+  background: rgba(81, 67, 49, 0.08);
+  color: var(--color-background);
 
-  font-size: 23px;
+  font-size: 1.4375rem;
   cursor: pointer;
 
   transition: all 0.3s ease;
 }
 
 .arrowControls button:hover {
-  background:  var(--color-secondary);
-  border-color:  var(--color-secondary);
-  color: var(--color-text);
+  background: var(--color-secondary);
+  border-color: var(--color-secondary);
+  color: var(--color-white);
 }
 
 /* Text Animation */
@@ -290,7 +290,7 @@
   }
 
   .heroText h1 {
-    font-size: 54px;
+    font-size: var(--font-page-title);
   }
 
   .carouselControls {
@@ -313,8 +313,7 @@
   }
 
   .overlay {
-    background:
-      linear-gradient(90deg, rgba(14, 29, 42, 0.82), rgba(14, 29, 42, 0.5)),
+    background: linear-gradient(90deg, rgba(14, 29, 42, 0.82), rgba(14, 29, 42, 0.5)),
       linear-gradient(0deg, rgba(14, 29, 42, 0.55), transparent);
   }
 
@@ -324,17 +323,17 @@
   }
 
   .heroText h1 {
-    font-size: clamp(37px, 10vw, 48px);
+    font-size: var(--font-page-title-mobile);
     line-height: 1.15;
   }
 
   .heroText p {
-    font-size: 14px;
+    font-size: 1rem;
     line-height: 1.7;
   }
 
   .heroCategory {
-    font-size: 10px;
+    font-size: 0.9375rem;
     letter-spacing: 2px;
   }
 
@@ -346,7 +345,7 @@
   .primaryBtn,
   .secondaryBtn {
     padding: 13px 15px;
-    font-size: 12px;
+    font-size: 0.9375rem;
     gap: 9px;
   }
 
@@ -359,7 +358,7 @@
   .arrowControls button {
     width: 36px;
     height: 36px;
-    font-size: 19px;
+    font-size: 1.1875rem;
   }
 
   .dot {
@@ -371,7 +370,7 @@
   }
 
   .slideCounter {
-    font-size: 12px;
+    font-size: 0.9375rem;
     gap: 7px;
   }
 

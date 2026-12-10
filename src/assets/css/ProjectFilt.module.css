@@ -4,8 +4,8 @@
   padding: 15px;
   margin-bottom: 25px;
 
-  background: var(--color-ivory, #FFFEF8);
-  border: 1px solid #EAE6D9;
+  background: var(--color-ivory, var(--color-background));
+  border: 1px solid var(--color-surface-alt);
   border-radius: 12px;
 
   box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
@@ -23,14 +23,15 @@
   height: 45px;
   padding: 0 14px;
 
-  border: 1px solid #D5DCE0;
+  border: 1px solid var(--color-border);
+  border-color: var(--color-control-border);
   border-radius: 8px;
 
   background: #FFFFFF;
-  color: #46545E;
+  color: var(--color-text-muted);
 
   font-family: inherit;
-  font-size: 13px;
+  font-size: 1rem;
   outline: none;
   cursor: pointer;
 
@@ -38,7 +39,7 @@
 }
 
 .filterSelect:focus {
-  border-color: var(--color-primary, #79B8DC);
+  border-color: var(--color-primary);
   box-shadow: 0 0 0 3px rgba(121, 184, 220, 0.16);
 }
 
@@ -54,7 +55,7 @@
 
   border-radius: 8px;
   font-family: inherit;
-  font-size: 13px;
+  font-size: 1rem;
   font-weight: 700;
 
   cursor: pointer;
@@ -62,24 +63,24 @@
 }
 
 .searchButton {
-  border: 1px solid #397FA8;
-  background: #397FA8;
+  border: 1px solid var(--color-primary);
+  background: var(--color-primary);
   color: #FFFFFF;
 }
 
 .searchButton:hover {
-  background: #28678F;
-  border-color: #28678F;
+  background: var(--color-primary);
+  border-color: var(--color-primary);
 }
 
 .resetButton {
-  border: 1px solid var(--color-primary, #79B8DC);
+  border: 1px solid var(--color-primary);
   background: transparent;
-  color: #397FA8;
+  color: var(--color-primary);
 }
 
 .resetButton:hover {
-  background: var(--color-ice-blue, #D5ECF8);
+  background: var(--color-ice-blue, var(--color-surface-alt));
 }
 
 .searchButton:hover,
