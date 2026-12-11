@@ -105,9 +105,9 @@
 .heroText p {
   max-width: 590px;
 
-  font-size: 1.0625rem;
+  font-size: 20px;
   line-height: 1.8;
-  font-weight: 400;
+  font-weight: 500;
 
   color: var(--color-ice-blue);
 
@@ -242,25 +242,50 @@
 }
 
 .arrowControls button {
-  width: 43px;
-  height: 43px;
+  width: 52px;
+  height: 52px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 
-  border: 1px solid var(--color-ice-blue);
+  border: 2px solid var(--color-white);
   border-radius: 50%;
 
-  background: rgba(81, 67, 49, 0.08);
-  color: var(--color-background);
+  background: var(--color-primary);
+  color: var(--color-white);
+  box-shadow: 0 2px 8px rgba(48, 47, 41, 0.4);
 
-  font-size: 1.4375rem;
   cursor: pointer;
 
-  transition: all 0.3s ease;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.arrowControls button svg {
+  width: 26px;
+  height: 26px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .arrowControls button:hover {
   background: var(--color-secondary);
-  border-color: var(--color-secondary);
-  color: var(--color-white);
+  transform: translateY(-2px);
+}
+
+.arrowControls button:focus-visible {
+  outline: 3px solid var(--color-white);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px var(--color-primary);
+}
+
+.arrowControls button:active {
+  transform: scale(0.94);
 }
 
 /* Text Animation */
@@ -303,9 +328,9 @@
 
 @media (max-width: 600px) {
   .heroSection {
-    height: 75vh;
-    min-height: 540px;
-    max-height: 700px;
+    height: 68vh;
+    min-height: 480px;
+    max-height: 640px;
   }
 
   .heroSlide {
@@ -323,59 +348,66 @@
   }
 
   .heroText h1 {
-    font-size: var(--font-page-title-mobile);
-    line-height: 1.15;
+    font-size: clamp(1.5rem, 7vw, 1.875rem);
+    line-height: 1.1;
+    margin-bottom: 15px;
   }
 
   .heroText p {
-    font-size: 1rem;
-    line-height: 1.7;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
   }
 
   .heroCategory {
     font-size: 0.9375rem;
-    letter-spacing: 2px;
+    letter-spacing: 0.06em;
+    gap: 8px;
+    margin-bottom: 16px;
   }
 
   .heroActions {
-    gap: 10px;
+    gap: 8px;
     flex-wrap: wrap;
   }
 
   .primaryBtn,
   .secondaryBtn {
-    padding: 13px 15px;
-    font-size: 0.9375rem;
-    gap: 9px;
+    padding: 10px 12px;
+    font-size: 0.875rem;
+    gap: 8px;
   }
 
   .carouselControls {
-    left: 7%;
-    right: 7%;
-    bottom: 22px;
+    left: 5%;
+    right: 5%;
+    bottom: 16px;
+  }
+
+  .arrowControls {
+    gap: 8px;
   }
 
   .arrowControls button {
-    width: 36px;
-    height: 36px;
-    font-size: 1.1875rem;
+    width: 44px;
+    height: 44px;
   }
 
   .dot {
-    width: 14px;
+    width: 12px;
   }
 
   .activeDot {
-    width: 30px;
+    width: 24px;
   }
 
   .slideCounter {
-    font-size: 0.9375rem;
-    gap: 7px;
+    font-size: 0.875rem;
+    gap: 5px;
   }
 
   .counterLine {
-    width: 20px;
+    width: 16px;
   }
 }
 
@@ -383,8 +415,14 @@
   .heroSlide,
   .heroText h1,
   .heroText p,
-  .heroActions {
+  .heroActions,
+  .arrowControls button {
     animation: none;
     transition: none;
+  }
+
+  .arrowControls button:hover,
+  .arrowControls button:active {
+    transform: none;
   }
 }

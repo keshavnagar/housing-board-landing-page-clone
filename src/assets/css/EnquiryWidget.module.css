@@ -65,7 +65,7 @@
   left: 50%;
   transform: translate(-50%, -50%);
 
-  width: 540px;
+  width: min(540px, calc(100vw - 32px));
   max-height: calc(100dvh - 40px);
 
   display: flex;
@@ -366,6 +366,21 @@
     width: calc(100vw - 20px);
     max-height: calc(100dvh - 20px);
     border-radius: 12px;
+  }
+
+  .tooltip {
+    top: auto;
+    right: 0;
+    bottom: calc(100% + 10px);
+    max-width: calc(100vw - 40px);
+    white-space: normal;
+    text-align: center;
+    transform: translateY(8px);
+  }
+
+  .floatingButton:hover .tooltip,
+  .floatingButton:focus-visible .tooltip {
+    transform: translateY(0);
   }
 
   .formRow {

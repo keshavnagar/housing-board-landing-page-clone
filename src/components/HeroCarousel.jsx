@@ -86,7 +86,7 @@ const HeroCarousel = () => {
                                 {slide.heading}
                             </h1>
 
-                            <p style={{fontSize: "20px", fontWeight: "500"}} key={`description-${currentSlide}`}>
+                            <p key={`description-${currentSlide}`}>
                                 {slide.description}
                             </p>
 
@@ -146,17 +146,31 @@ const HeroCarousel = () => {
                 <div className={styles.arrowControls}>
 
                     <button
+                        type="button"
                         onClick={prevSlide}
                         aria-label="Previous slide"
                     >
-                        ←
+                        <svg
+                            aria-hidden="true"
+                            viewBox="0 0 24 24"
+                            focusable="false"
+                        >
+                            <path d="m15 18-6-6 6-6" />
+                        </svg>
                     </button>
 
                     <button
+                        type="button"
                         onClick={nextSlide}
                         aria-label="Next slide"
                     >
-                        →
+                        <svg
+                            aria-hidden="true"
+                            viewBox="0 0 24 24"
+                            focusable="false"
+                        >
+                            <path d="m9 18 6-6-6-6" />
+                        </svg>
                     </button>
 
                 </div>

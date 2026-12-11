@@ -187,11 +187,6 @@
    CARD CONTENT
 ========================================= */
 
-.cardContent {
-  flex: 1;
-  padding: 5px 20px;
-}
-
 .updateItem {
   padding: 17px 0;
   border-bottom: 1px solid var(--color-surface-alt);
@@ -403,10 +398,6 @@
     padding: 17px 16px;
   }
 
-  .cardContent {
-    padding: 5px 16px;
-  }
-
   .cardHeading h3 {
     font-size: var(--font-card-title-mobile);
   }
@@ -416,7 +407,7 @@
     line-height: 1.6;
   }
 
-   .cardContent {
+  .cardContent {
     height: 260px;
     max-height: 260px;
     padding: 5px 16px;

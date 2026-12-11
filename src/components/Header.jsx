@@ -1,6 +1,6 @@
 import styles from "../assets/css/Header.module.css";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faSun, faMoon } from "@fortawesome/free-solid-svg-icons";
+import { faSun, faMoon, faBars, faXmark } from "@fortawesome/free-solid-svg-icons";
 import { faHouse } from "@fortawesome/free-solid-svg-icons";
 import { useState } from "react";
 import { faCalendarCheck, faChevronDown } from "@fortawesome/free-solid-svg-icons";
@@ -10,6 +10,12 @@ import { navItems } from "../data/navData";
 function Header() {
     const [darkMode, setDarkMode] = useState(false);
     const [openMenu, setOpenMenu] = useState(null);
+    const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+    const closeMobileMenu = () => {
+        setMobileMenuOpen(false);
+        setOpenMenu(null);
+    };
 
     return (
         <header className={styles.header}>
@@ -88,9 +94,26 @@ function Header() {
 
             {/* Layer 3: Navigation */}
             <div className={styles.bottomLayer}>
-                <nav className={styles.navBar}>
-                    <div className={styles.navLinks}>
-                        <a href="/" className={styles.homeLink}>
+                <nav className={styles.navBar} aria-label="Main navigation">
+                    <button
+                        type="button"
+                        className={styles.menuButton}
+                        aria-label={mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+                        aria-controls="primary-navigation"
+                        aria-expanded={mobileMenuOpen}
+                        onClick={() => {
+                            setMobileMenuOpen(!mobileMenuOpen);
+                            setOpenMenu(null);
+                        }}
+                    >
+                        <FontAwesomeIcon icon={mobileMenuOpen ? faXmark : faBars} />
+                    </button>
+
+                    <div
+                        className={`${styles.navLinks} ${mobileMenuOpen ? styles.navLinksOpen : ""}`}
+                        id="primary-navigation"
+                    >
+                        <a href="/" className={styles.homeLink} onClick={closeMobileMenu}>
                             <FontAwesomeIcon icon={faHouse} />
                             <span>Home</span>
                         </a>
@@ -100,14 +123,16 @@ function Header() {
                                 key={item.label}
                             >
                                 <div className={styles.navItemHeading}>
-                                    <a href={item.href}>{item.label}</a>
+                                    <a href={item.href} onClick={closeMobileMenu}>{item.label}</a>
                                     <button
                                         type="button"
                                         className={styles.dropdownToggle}
                                         aria-label={`Toggle ${item.label} submenu`}
                                         aria-haspopup="true"
                                         aria-expanded={openMenu === item.label}
-                                        onClick={() => setOpenMenu(openMenu === item.label ? null : item.label)}
+                                        onClick={() => {
+                                            setOpenMenu(openMenu === item.label ? null : item.label);
+                                        }}
                                     >
                                         <FontAwesomeIcon icon={faChevronDown} />
                                     </button>
@@ -116,7 +141,7 @@ function Header() {
                                     <ul className={styles.submenu} aria-label={`${item.label} submenu`}>
                                         {item.children.map((child) => (
                                             <li key={child.label}>
-                                                <a href={child.href} onClick={() => setOpenMenu(null)}>
+                                                <a href={child.href} onClick={closeMobileMenu}>
                                                     {child.label}
                                                 </a>
                                             </li>
@@ -125,11 +150,11 @@ function Header() {
                                 )}
                             </div>
                         ))}
-                        <a href="/bookingOpen" className={styles.bookingBtn}>
+                        <a href="/bookingOpen" className={styles.bookingBtn} onClick={closeMobileMenu}>
                             <FontAwesomeIcon icon={faCalendarCheck} />
                             <span>Booking Open</span>
                         </a>
-                        <a href="/oldSite" className={styles.oldSiteBtn}>
+                        <a href="/oldSite" className={styles.oldSiteBtn} onClick={closeMobileMenu}>
                             <FontAwesomeIcon icon={faArrowUpRightFromSquare} />
                             <span>Old Site</span>
                         </a>

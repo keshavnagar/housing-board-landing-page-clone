@@ -327,9 +327,15 @@
 
 .menuButton {
   display: none;
-  border: none;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-primary);
+  border-radius: 6px;
   background: transparent;
-  font-size: 1.375rem;
+  color: var(--color-text);
+  font-size: 1.25rem;
   cursor: pointer;
 }
 
@@ -435,46 +441,186 @@
   box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
 }
 
-/* Responsive */
+@media (max-width: 1280px) {
+  .navBar {
+    position: relative;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .menuButton {
+    display: inline-flex;
+  }
+
+  .navLinks {
+    position: absolute;
+    top: 100%;
+    right: 4%;
+    left: 4%;
+    z-index: 1003;
+    display: none;
+    max-height: calc(100dvh - 120px);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+    overflow-y: auto;
+    padding: 8px;
+    background: var(--color-vanilla);
+    box-shadow: 0 12px 28px rgba(20, 35, 45, 0.18);
+  }
+
+  .navLinksOpen {
+    display: flex;
+  }
+
+  .navLinks > a {
+    width: 100%;
+    min-height: 44px;
+    justify-content: flex-start;
+    padding: 10px;
+  }
+
+  .navItem {
+    width: 100%;
+  }
+
+  .navItemHeading {
+    white-space: normal;
+  }
+
+  .navItemHeading > a {
+    flex: 1;
+    min-height: 44px;
+    padding: 10px;
+    white-space: normal;
+  }
+
+  .dropdownToggle {
+    width: 44px;
+    height: 44px;
+    flex: 0 0 44px;
+  }
+
+  .submenu {
+    position: static;
+    display: none;
+    width: 100%;
+    max-height: min(45vh, 360px);
+    grid-template-columns: 1fr;
+    overflow-y: auto;
+    border: 0;
+    border-top: 1px solid var(--color-surface-alt);
+    border-radius: 0;
+    box-shadow: none;
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .navItemOpen .submenu,
+  .navItem:focus-within .submenu {
+    display: grid;
+    visibility: visible;
+  }
+
+  .bookingBtn,
+  .oldSiteBtn {
+    width: 100%;
+    min-height: 44px;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 1100px) {
+  .dateTime {
+    display: none;
+  }
+}
+
+@media (max-width: 992px) {
+  .topLayer {
+    position: relative;
+    height: auto;
+  }
+
+  .topBar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px 16px;
+    padding: 8px 5%;
+  }
+
+  .govIdentity {
+    grid-column: 1 / -1;
+    min-width: 0;
+  }
+
+  .govIdentity > div,
+  .departmentText {
+    min-width: 0;
+  }
+
+  .govIdentity h2,
+  .departmentText h3 {
+    overflow-wrap: anywhere;
+  }
+
+  .skipControls {
+    grid-column: 1;
+  }
+
+  .language {
+    grid-column: 2;
+    justify-self: end;
+  }
+
+  .accessibility {
+    grid-column: 1 / -1;
+    justify-self: end;
+  }
+
+  .bottomLayer {
+    top: 0;
+  }
+
+  .departmentBar {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .departmentIdentity,
+  .departmentRight {
+    width: 100%;
+  }
+
+  .departmentIdentity {
+    min-width: 0;
+  }
+
+  .departmentRight {
+    justify-content: space-between;
+  }
+
+}
+
 @media (max-width: 600px) {
   .topBar {
-    padding: 10px 4%;
+    padding: 8px 5%;
   }
 
   .govIdentity h2 {
-    font-size: 1rem;
+    font-size: 0.9375rem;
   }
 
   .departmentBar h3 {
     font-size: var(--font-subheading-mobile);
   }
 
+  .departmentTagline p {
+    font-size: var(--font-subheading-mobile);
+  }
+
   .accessibility {
     gap: 3px;
-  }
-
-  .navLinks {
-    gap: 12px;
-  }
-
-  .navLinks a {
-    font-size: 0.9375rem;
-  }
-
-  .submenu {
-    grid-template-columns: 1fr;
-    width: min(340px, calc(100vw - 24px));
-    max-height: min(60vh, 420px);
-  }
-
-  .navItem:first-of-type .submenu {
-    left: 0;
-    transform: translateY(8px);
-  }
-
-  .navItem:first-of-type:hover .submenu,
-  .navItem:first-of-type:focus-within .submenu,
-  .navItem:first-of-type.navItemOpen .submenu {
-    transform: translateY(0);
   }
 }
