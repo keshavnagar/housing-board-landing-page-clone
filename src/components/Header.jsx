@@ -77,7 +77,7 @@ function Header() {
                         </div>
                         <div className={styles.nationalEmblem}>
                             <img
-                                src="\images\Ashoka Stambh.png"
+                                src="\images\AshokaStambh.svg"
                                 alt="National Emblem of India"
                             />
                         </div>

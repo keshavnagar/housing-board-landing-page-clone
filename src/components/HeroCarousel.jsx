@@ -8,7 +8,7 @@ const slides = [
         description:
             "Strategically located commercial properties supporting business growth with clear approvals, reliable infrastructure, and long-term value.",
         image:
-            "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=2000&q=85",
+            "images/Apartment.png",
         category: "DISCOVER YOUR NEXT HOME",
     },
     {
@@ -24,7 +24,7 @@ const slides = [
         description:
             "Affordable government-approved housing schemes with transparent policies, secure processes, and citizen-friendly services designed for every family.",
         image:
-            "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=85",
+            "images/ResidentialArea.png",
         category: "A BETTER PLACE TO LIVE",
     },
 ];
@@ -86,7 +86,7 @@ const HeroCarousel = () => {
                                 {slide.heading}
                             </h1>
 
-                            <p key={`description-${currentSlide}`}>
+                            <p style={{fontSize: "20px", fontWeight: "500"}} key={`description-${currentSlide}`}>
                                 {slide.description}
                             </p>
 

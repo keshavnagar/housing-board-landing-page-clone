@@ -11,7 +11,6 @@
   z-index: 1002;
 
   height: 40px;
- 
 }
 
 .middleLayer {
@@ -26,14 +25,18 @@
 }
 
 .topBar {
-  background: linear-gradient(90deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  background: linear-gradient(
+    90deg,
+    var(--color-primary) 0%,
+    var(--color-secondary) 100%
+  );
   color: var(--color-white);
   padding: 2.5px 5%;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  box-shadow: 2px 1px 4px rgba(101, 113, 122, 0.10);
+  box-shadow: 2px 1px 4px rgba(101, 113, 122, 0.1);
 }
 
 .skipControls {
@@ -112,7 +115,11 @@
 }
 
 .departmentBar {
-  background: linear-gradient(90deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  background: linear-gradient(
+    90deg,
+    var(--color-primary) 0%,
+    var(--color-secondary) 100%
+  );
   color: var(--color-white);
   padding: 7.5px 5%;
   display: flex;
@@ -161,7 +168,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-   box-shadow: 2px 1px 4px rgba(101, 113, 122, 0.10);
+  box-shadow: 2px 1px 4px rgba(101, 113, 122, 0.1);
 }
 
 .navLinks {
@@ -210,7 +217,9 @@
   background: transparent;
   color: var(--color-text);
   cursor: pointer;
-  transition: background-color 0.2s ease, transform 0.2s ease;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
 }
 
 .dropdownToggle:hover,
@@ -245,7 +254,10 @@
   opacity: 0;
   visibility: hidden;
   transform: translateY(8px);
-  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s;
+  transition:
+    opacity 0.18s ease,
+    transform 0.18s ease,
+    visibility 0.18s;
 }
 
 .submenu li {
@@ -280,7 +292,9 @@
   font-size: 1rem;
   line-height: 1.5;
   white-space: normal;
-  transition: color 0.18s ease, background-color 0.18s ease;
+  transition:
+    color 0.18s ease,
+    background-color 0.18s ease;
 }
 
 .submenu a:hover,
@@ -335,6 +349,7 @@
   width: 48px;
   height: 48px;
   object-fit: contain;
+  
 }
 
 /* Theme Button */
@@ -462,5 +477,4 @@
   .navItem:first-of-type.navItemOpen .submenu {
     transform: translateY(0);
   }
-
 }

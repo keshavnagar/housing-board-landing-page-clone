@@ -43,8 +43,8 @@
   background: linear-gradient(
       90deg,
       rgba(81, 67, 49, 0.92) 0%,
-      rgba(81, 67, 49, 0.75) 42%,
-      rgba(81, 67, 49, 0.2) 100%
+      rgba(81, 67, 49, 0.75) 21%,
+      rgba(81, 67, 49, 0.2) 50%
     ),
     linear-gradient(0deg, rgba(81, 67, 49, 0.4), transparent 50%);
 }
